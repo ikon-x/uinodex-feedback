@@ -1,0 +1,39 @@
+name: Report a problem
+description: Something does not work in the app, the web panel or the MCP server.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**This issue is public.** Remove names, addresses, keys and other private data before you post."
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, and what happened?
+      placeholder: |
+        1. I opened ...
+        2. I tapped ...
+        3. I expected ..., but ...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Error details
+      description: The app fills this in when you report from an error screen.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: In the app, see Settings.
+  - type: input
+    id: platform
+    attributes:
+      label: Device and system
+      placeholder: Pixel 9, Android 16
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you post
+      options:
+        - label: I removed passwords, keys, addresses and personal data.
+          required: true

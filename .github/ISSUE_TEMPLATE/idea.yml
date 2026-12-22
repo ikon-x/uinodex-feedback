@@ -1,0 +1,16 @@
+name: Suggest an idea
+description: A feature, component or connection you would like.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: Describe the need first, for example "see my solar production on my phone".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+      description: Links to the device, service or API help.
